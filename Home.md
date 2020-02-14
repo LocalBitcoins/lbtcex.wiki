@@ -1,1 +1,1 @@
-Welcome to the lbtcex wiki! BY: MOHAMMED ISRAIL
+Welcome to the lbtcex wiki!
